@@ -1,0 +1,32 @@
+{
+  "/login": {
+    "post": {
+      "data": {
+        "status": "ok",
+        "message": "Успешный вход"
+      }
+    }
+  },
+  "/history": {
+    "get": {
+      "data": [
+        {
+          "preview": "img/scene1.svg",
+          "prompt": "Космическая станция",
+          "model": "SDXL 1.0 + LoRA",
+          "status": "Готово",
+          "time": "14.8с",
+          "link": "chat.html"
+        },
+        {
+          "preview": "img/scene2.svg",
+          "prompt": "Киберпанк город",
+          "model": "Stable Diffusion 2.1",
+          "status": "Готово",
+          "time": "18.2с",
+          "link": "chat.html"
+        }
+      ]
+    }
+  }
+}
